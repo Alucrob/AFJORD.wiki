@@ -12,7 +12,7 @@ The scraper loaded the page but couldn't find any images.
 
 - **Wrong URL** — Make sure you're using the right page. For Facebook use the `/photos` tab. For Shopify use `/collections/all`. For WordPress use a gallery or media page rather than the homepage.
 - **JavaScript-rendered page without cookies** — Some sites load images via JavaScript. Enable **Session Cookies** mode even if you don't need to log in — this activates the headless browser which can handle JS-rendered pages.
-- **Page requires login** — You need session cookies. See [[Scraping Facebook](https://claude.ai/chat/Scraping-Facebook)](Scraping-Facebook) or [[Scraping Instagram](https://claude.ai/chat/Scraping-Instagram)](Scraping-Instagram).
+- **Page requires login** — You need session cookies. See [[Scraping Facebook](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Facebook)](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Facebook) or [[Scraping Instagram](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Instagram)](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Instagram).
 - **Site blocks scrapers** — Try adding a delay and reducing threads to 1.
 
 ---
