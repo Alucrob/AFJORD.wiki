@@ -65,6 +65,17 @@ When a client needs their website migrated or their content archived, ROM Scrape
 
 ---
 
+## Quick Links
+
+- [[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started)
+- [[How to Scrape Facebook](https://claude.ai/chat/Scraping-Facebook)](Scraping-Facebook)
+- [[How to Scrape Instagram](https://claude.ai/chat/Scraping-Instagram)](Scraping-Instagram)
+- [[Settings Guide](https://claude.ai/chat/Settings-Guide)](Settings-Guide)
+- [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting)
+- [[How Updates Work](https://claude.ai/chat/Updates)](Updates)
+
+---
+
 ## Need Help?
 
 Contact your team lead for questions or issues with ROM Scraper.
