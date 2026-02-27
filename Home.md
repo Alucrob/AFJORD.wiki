@@ -25,12 +25,12 @@ Any website | Use Custom URL preset
 <hr>
 <h2>Quick Links</h2>
 <ul>
-<li><a href="https://claude.ai/chat/Getting-Started">Getting Started</a></li>
-<li><a href="https://claude.ai/chat/Scraping-Facebook">How to Scrape Facebook</a></li>
-<li><a href="https://claude.ai/chat/Scraping-Instagram">How to Scrape Instagram</a></li>
-<li><a href="https://claude.ai/chat/Settings-Guide">Settings Guide</a></li>
-<li><a href="https://claude.ai/chat/Troubleshooting">Troubleshooting</a></li>
-<li><a href="https://claude.ai/chat/Updates">How Updates Work</a></li>
+<li><a href="https://github.com/Alucrob/Rom-Scraper/wiki/Getting-Started">Getting Started</a></li>
+<li><a href="https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Facebook">How to Scrape Facebook</a></li>
+<li><a href="https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Instagram">How to Scrape Instagram</a></li>
+<li><a href="https://github.com/Alucrob/Rom-Scraper/wiki/Settings-Guide">Settings Guide</a></li>
+<li><a href="https://github.com/Alucrob/Rom-Scraper/wiki/Troubleshooting">Troubleshooting</a></li>
+<li><a href="https://github.com/Alucrob/Rom-Scraper/wiki/Updates">How Updates Work</a></li>
 </ul>
 <hr>
 <h2>Need Help?</h2>
@@ -67,12 +67,12 @@ When a client needs their website migrated or their content archived, ROM Scrape
 
 ## Quick Links
 
-- [[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started)
-- [[How to Scrape Facebook](https://claude.ai/chat/Scraping-Facebook)](Scraping-Facebook)
-- [[How to Scrape Instagram](https://claude.ai/chat/Scraping-Instagram)](Scraping-Instagram)
-- [[Settings Guide](https://claude.ai/chat/Settings-Guide)](Settings-Guide)
-- [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting)
-- [[How Updates Work](https://claude.ai/chat/Updates)](Updates)
+- [[Getting Started](https://github.com/Alucrob/Rom-Scraper/wiki/Getting-Started)](https://github.com/Alucrob/Rom-Scraper/wiki/Getting-Started)
+- [[How to Scrape Facebook](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Facebook)](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Facebook)
+- [[How to Scrape Instagram](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Instagram)](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Instagram)
+- [[Settings Guide](https://github.com/Alucrob/Rom-Scraper/wiki/Settings-Guide)](https://github.com/Alucrob/Rom-Scraper/wiki/Settings-Guide)
+- [[Troubleshooting](https://github.com/Alucrob/Rom-Scraper/wiki/Troubleshooting)](https://github.com/Alucrob/Rom-Scraper/wiki/Troubleshooting)
+- [[How Updates Work](https://github.com/Alucrob/Rom-Scraper/wiki/Updates)](https://github.com/Alucrob/Rom-Scraper/wiki/Updates)
 
 ---
 
