@@ -60,6 +60,6 @@ When ROM Scraper opens you'll see:
 
 ## Next Steps
 
-- [[How to Scrape Facebook](https://claude.ai/chat/Scraping-Facebook)](Scraping-Facebook)
-- [[How to Scrape Instagram](https://claude.ai/chat/Scraping-Instagram)](Scraping-Instagram)
-- [[Settings Guide](https://claude.ai/chat/Settings-Guide)](Settings-Guide)
+- [[How to Scrape Facebook](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Facebook)](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Facebook)
+- [[How to Scrape Instagram](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Instagram)](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Instagram)
+- [[Settings Guide](https://github.com/Alucrob/Rom-Scraper/wiki/Settings-Guide)](https://github.com/Alucrob/Rom-Scraper/wiki/Settings-Guide)
