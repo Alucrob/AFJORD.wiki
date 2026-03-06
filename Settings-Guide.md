@@ -58,11 +58,11 @@ All Files | Everything regardless of type
 <li><strong>Platform</strong> — select which platform you're scraping</li>
 <li>Fill in the cookie values for the selected platform</li>
 </ul>
-<p>See <a href="https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Facebook">Scraping Facebook</a> and <a href="https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Instagram">Scraping Instagram</a> for detailed cookie instructions.</p></body></html><!--EndFragment-->
+<p>See <a href="https://github.com/Alucrob/AFJORD/wiki/Scraping-Facebook">Scraping Facebook</a> and <a href="https://github.com/Alucrob/AFJORD/wiki/Scraping-Instagram">Scraping Instagram</a> for detailed cookie instructions.</p></body></html><!--EndFragment-->
 </body>
 </html># Settings Guide
 
-A full explanation of every setting in ROM Scraper and when to use each one.
+A full explanation of every setting in AFJORD and when to use each one.
 
 ---
 
@@ -180,4 +180,4 @@ Used for platforms that require login (Facebook, Instagram, Twitter).
 - **Platform** — select which platform you're scraping
 - Fill in the cookie values for the selected platform
 
-See [[Scraping Facebook](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Facebook)](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Facebook) and [[Scraping Instagram](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Instagram)](https://github.com/Alucrob/Rom-Scraper/wiki/Scraping-Instagram) for detailed cookie instructions.
+See [[Scraping Facebook](https://github.com/Alucrob/AFJORD/wiki/Scraping-Facebook)](https://github.com/Alucrob/AFJORD/wiki/Scraping-Facebook) and [[Scraping Instagram](https://github.com/Alucrob/AFJORD/wiki/Scraping-Instagram)](https://github.com/Alucrob/AFJORD/wiki/Scraping-Instagram) for detailed cookie instructions.
