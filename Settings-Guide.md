@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Settings Guide</h1>
-<p>A full explanation of every setting in ROM Scraper and when to use each one.</p>
+<p>A full explanation of every setting in AFJORD and when to use each one.</p>
 <hr>
 <h2>URL</h2>
 <p>The web address of the page you want to scrape. Tips:</p>
