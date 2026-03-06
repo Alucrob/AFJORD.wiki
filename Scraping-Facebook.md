@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Scraping Facebook</h1>
-<p>Facebook blocks anonymous scraping so ROM Scraper uses your browser session cookies to log in as you and download content. Your credentials are never stored — cookies are only held in memory while the app is open.</p>
+<p>Facebook blocks anonymous scraping so AFJORD Scraper uses your browser session cookies to log in as you and download content. Your credentials are never stored — cookies are only held in memory while the app is open.</p>
 <hr>
 <h2>Before You Start</h2>
 <ul>
@@ -58,9 +58,11 @@ Your cookies have expired. Repeat Step 1 to get fresh cookies and re-enter them.
 <p><strong>Downloads failing after finding images</strong>
 This can happen if Facebook's CDN detects unusual activity. Add a longer delay (3-4 seconds) and try again.</p></body></html><!--EndFragment-->
 </body>
-</html># Scraping Facebook
+</html>
 
-Facebook blocks anonymous scraping so ROM Scraper uses your browser session cookies to log in as you and download content. Your credentials are never stored — cookies are only held in memory while the app is open.
+# Scraping Facebook
+
+Facebook blocks anonymous scraping so AFJORD Scraper uses your browser session cookies to log in as you and download content. Your credentials are never stored — cookies are only held in memory while the app is open.
 
 ---
 
@@ -98,9 +100,9 @@ Facebook blocks anonymous scraping so ROM Scraper uses your browser session cook
 
 ---
 
-## Step 2 — Configure ROM Scraper
+## Step 2 — Configure AFJORD Scraper
 
-1. Open ROM Scraper
+1. Open AFJORD Scraper
 2. Click the **Facebook** preset in the left sidebar
 3. This fills in the URL format — replace `pagename` with the actual Facebook page username
    - Example: `https://www.facebook.com/ryansoutdoormedia/photos`
