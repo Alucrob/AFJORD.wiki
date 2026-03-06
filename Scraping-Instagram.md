@@ -55,7 +55,9 @@ Instagram heavily throttles requests. Try reducing Max Files to 25 and increasin
 <p><strong>Images downloading but very small file sizes</strong>
 You may be getting thumbnails instead of full resolution. This is a limitation of how Instagram serves content to scrapers — the full resolution versions require direct interaction with individual posts.</p></body></html><!--EndFragment-->
 </body>
-</html># Scraping Instagram
+</html>
+
+# Scraping Instagram
 
 Like Facebook, Instagram requires session cookies to access content. The process is very similar but uses different cookie names.
 
@@ -86,9 +88,9 @@ Like Facebook, Instagram requires session cookies to access content. The process
 
 ---
 
-## Step 2 — Configure ROM Scraper
+## Step 2 — Configure AFJORD Scraper
 
-1. Open ROM Scraper
+1. Open AFJORD Scraper
 2. Click the **Instagram** preset in the left sidebar
 3. Replace the example URL with the actual Instagram profile URL
    - For a profile's posts: `https://www.instagram.com/username/`
@@ -111,7 +113,7 @@ Like Facebook, Instagram requires session cookies to access content. The process
 | Content Types | Images only |
 | Deduplicate | On |
 
-> ⚠️ Instagram is aggressive about rate limiting. Always use a delay of at least 2 seconds. If you get errors, increase to 3-4 seconds and reduce Max Files.
+> ⚠️ Instagram is aggressive about rate limiting. Always use a delay of at least 2 seconds. If you get errors, increase to 3–4 seconds and reduce Max Files.
 
 ---
 
@@ -135,11 +137,11 @@ Like Facebook, Instagram requires session cookies to access content. The process
 
 ## Troubleshooting Instagram
 
-**"Redirected to login page"**
+**"Redirected to login page"**  
 Cookies have expired. Get fresh cookies from Chrome and re-enter them.
 
-**Very few images found**
+**Very few images found**  
 Instagram heavily throttles requests. Try reducing Max Files to 25 and increasing delay to 3 seconds.
 
-**Images downloading but very small file sizes**
+**Images downloading but very small file sizes**  
 You may be getting thumbnails instead of full resolution. This is a limitation of how Instagram serves content to scrapers — the full resolution versions require direct interaction with individual posts.
